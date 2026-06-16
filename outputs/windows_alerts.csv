@@ -1,0 +1,8 @@
+severity,rule,entity,source_ip,evidence,recommendation
+Medium,Repeated failed logons,jdoe,203.0.113.55,6 failed logons for jdoe from 203.0.113.55,"Validate with the user, review account lockout status, and block or investigate the source if unauthorized."
+Medium,Possible password spraying,"asmith, bpatel, cnguyen, drodriguez, ewilliams, fchen",198.51.100.23,Failed logons from 198.51.100.23 targeted 6 different accounts.,"Review authentication logs across systems, confirm no successful logons followed, and consider blocking the source."
+High,After-hours privileged activity,admin.local,192.168.1.50,Successful Logon for admin.local at 2026-06-10 18:42:12.,Verify change ticket or approved maintenance; review privileged session activity.
+High,After-hours privileged activity,admin.local,192.168.1.50,Special Privileges Assigned for admin.local at 2026-06-10 18:45:39.,Verify change ticket or approved maintenance; review privileged session activity.
+High,Successful logon after repeated failures,temp.contractor,203.0.113.77,Successful logon for temp.contractor after 3 failed attempts from same source.,Treat as possible account compromise until validated; review session activity and reset credentials if unauthorized.
+High,Account created outside normal hours,helpdesk.temp,192.168.1.52,Account helpdesk.temp created at 2026-06-11 23:58:49 on DC-01.,"Validate account creation request, disable if unauthorized, and review administrator actions."
+Medium,Service account authentication from external source,svc_backup,203.0.113.90,Service account svc_backup had 3 failed authentication attempt(s) from external IP 203.0.113.90.,Confirm expected service-account source ranges and restrict interactive or external authentication where possible.

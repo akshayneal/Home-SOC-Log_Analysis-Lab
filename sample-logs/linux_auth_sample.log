@@ -1,0 +1,26 @@
+Jun 10 08:15:01 ubuntu-lab sshd[1190]: Accepted password for akshay from 192.168.1.24 port 51244 ssh2
+Jun 10 08:18:31 ubuntu-lab sudo:   akshay : TTY=pts/0 ; PWD=/home/akshay ; USER=root ; COMMAND=/usr/bin/apt update
+Jun 10 09:21:14 ubuntu-lab sshd[1221]: Failed password for invalid user admin from 203.0.113.55 port 60110 ssh2
+Jun 10 09:21:26 ubuntu-lab sshd[1223]: Failed password for invalid user admin from 203.0.113.55 port 60112 ssh2
+Jun 10 09:21:39 ubuntu-lab sshd[1225]: Failed password for invalid user admin from 203.0.113.55 port 60114 ssh2
+Jun 10 09:21:51 ubuntu-lab sshd[1227]: Failed password for invalid user admin from 203.0.113.55 port 60116 ssh2
+Jun 10 09:22:04 ubuntu-lab sshd[1229]: Failed password for invalid user admin from 203.0.113.55 port 60118 ssh2
+Jun 10 09:22:18 ubuntu-lab sshd[1231]: Failed password for invalid user admin from 203.0.113.55 port 60120 ssh2
+Jun 10 10:03:10 ubuntu-lab sshd[1301]: Failed password for jdoe from 198.51.100.23 port 42001 ssh2
+Jun 10 10:03:27 ubuntu-lab sshd[1303]: Failed password for asmith from 198.51.100.23 port 42003 ssh2
+Jun 10 10:03:43 ubuntu-lab sshd[1305]: Failed password for bpatel from 198.51.100.23 port 42005 ssh2
+Jun 10 10:03:58 ubuntu-lab sshd[1307]: Failed password for cnguyen from 198.51.100.23 port 42007 ssh2
+Jun 10 10:04:15 ubuntu-lab sshd[1309]: Failed password for drodriguez from 198.51.100.23 port 42009 ssh2
+Jun 10 13:42:06 ubuntu-lab sshd[1460]: Accepted publickey for deploy from 192.168.1.10 port 48820 ssh2
+Jun 10 18:50:37 ubuntu-lab sshd[1519]: Accepted password for root from 192.168.1.50 port 58012 ssh2
+Jun 10 18:51:14 ubuntu-lab sudo:     root : TTY=pts/2 ; PWD=/root ; USER=root ; COMMAND=/usr/sbin/useradd helpdesk.temp
+Jun 11 02:17:09 ubuntu-lab sshd[1771]: Failed password for temp.contractor from 203.0.113.77 port 51100 ssh2
+Jun 11 02:17:24 ubuntu-lab sshd[1773]: Failed password for temp.contractor from 203.0.113.77 port 51102 ssh2
+Jun 11 02:17:39 ubuntu-lab sshd[1775]: Failed password for temp.contractor from 203.0.113.77 port 51104 ssh2
+Jun 11 02:18:03 ubuntu-lab sshd[1777]: Accepted password for temp.contractor from 203.0.113.77 port 51106 ssh2
+Jun 11 02:18:28 ubuntu-lab sudo: temp.contractor : TTY=pts/1 ; PWD=/home/temp.contractor ; USER=root ; COMMAND=/bin/cat /etc/shadow
+Jun 11 07:43:01 ubuntu-lab sshd[1840]: Accepted password for klee from 192.168.1.31 port 50118 ssh2
+Jun 11 11:11:45 ubuntu-lab sshd[1930]: Failed password for svc_backup from 203.0.113.90 port 39312 ssh2
+Jun 11 11:12:03 ubuntu-lab sshd[1932]: Failed password for svc_backup from 203.0.113.90 port 39314 ssh2
+Jun 11 11:12:22 ubuntu-lab sshd[1934]: Failed password for svc_backup from 203.0.113.90 port 39316 ssh2
+Jun 11 23:59:19 ubuntu-lab sudo: helpdesk.temp : TTY=pts/3 ; PWD=/home/helpdesk.temp ; USER=root ; COMMAND=/usr/sbin/usermod -aG sudo helpdesk.temp

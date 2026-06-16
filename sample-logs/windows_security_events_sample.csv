@@ -1,0 +1,31 @@
+timestamp,event_id,event_name,account,source_ip,workstation,status,logon_type,process_name,notes
+2026-06-10 08:02:14,4624,Successful Logon,ashankar,192.168.1.24,WIN-LAPTOP-01,success,2,winlogon.exe,Normal interactive login
+2026-06-10 08:05:32,4624,Successful Logon,svc_backup,192.168.1.10,SRV-BACKUP-01,success,3,svchost.exe,Expected service account network logon
+2026-06-10 09:11:45,4625,Failed Logon,jdoe,203.0.113.55,WIN-WKS-04,failed,3,lsass.exe,Bad password
+2026-06-10 09:12:03,4625,Failed Logon,jdoe,203.0.113.55,WIN-WKS-04,failed,3,lsass.exe,Bad password
+2026-06-10 09:12:24,4625,Failed Logon,jdoe,203.0.113.55,WIN-WKS-04,failed,3,lsass.exe,Bad password
+2026-06-10 09:12:46,4625,Failed Logon,jdoe,203.0.113.55,WIN-WKS-04,failed,3,lsass.exe,Bad password
+2026-06-10 09:13:10,4625,Failed Logon,jdoe,203.0.113.55,WIN-WKS-04,failed,3,lsass.exe,Bad password
+2026-06-10 09:13:41,4625,Failed Logon,jdoe,203.0.113.55,WIN-WKS-04,failed,3,lsass.exe,Bad password
+2026-06-10 09:15:10,4740,Account Locked Out,jdoe,203.0.113.55,DC-01,locked,3,lsass.exe,Account lockout after repeated failures
+2026-06-10 10:02:05,4625,Failed Logon,asmith,198.51.100.23,WIN-WKS-07,failed,3,lsass.exe,Bad password
+2026-06-10 10:02:18,4625,Failed Logon,bpatel,198.51.100.23,WIN-WKS-07,failed,3,lsass.exe,Bad password
+2026-06-10 10:02:31,4625,Failed Logon,cnguyen,198.51.100.23,WIN-WKS-07,failed,3,lsass.exe,Bad password
+2026-06-10 10:02:44,4625,Failed Logon,drodriguez,198.51.100.23,WIN-WKS-07,failed,3,lsass.exe,Bad password
+2026-06-10 10:03:02,4625,Failed Logon,ewilliams,198.51.100.23,WIN-WKS-07,failed,3,lsass.exe,Bad password
+2026-06-10 10:03:20,4625,Failed Logon,fchen,198.51.100.23,WIN-WKS-07,failed,3,lsass.exe,Bad password
+2026-06-10 12:14:51,4624,Successful Logon,mgarcia,192.168.1.41,WIN-WKS-02,success,2,winlogon.exe,Normal interactive login
+2026-06-10 14:38:10,4625,Failed Logon,guest,192.168.1.80,WIN-WKS-09,failed,10,lsass.exe,Attempt against disabled/default account
+2026-06-10 14:39:55,4625,Failed Logon,administrator,192.168.1.80,WIN-WKS-09,failed,10,lsass.exe,Attempt against admin account via remote logon
+2026-06-10 18:42:12,4624,Successful Logon,admin.local,192.168.1.50,WIN-ADMIN-01,success,10,winlogon.exe,Remote administrative login after hours
+2026-06-10 18:45:39,4672,Special Privileges Assigned,admin.local,192.168.1.50,WIN-ADMIN-01,success,10,winlogon.exe,Admin privileges assigned to new logon
+2026-06-11 02:16:03,4625,Failed Logon,temp.contractor,203.0.113.77,WIN-WKS-11,failed,3,lsass.exe,After-hours failed login
+2026-06-11 02:16:24,4625,Failed Logon,temp.contractor,203.0.113.77,WIN-WKS-11,failed,3,lsass.exe,After-hours failed login
+2026-06-11 02:16:46,4625,Failed Logon,temp.contractor,203.0.113.77,WIN-WKS-11,failed,3,lsass.exe,After-hours failed login
+2026-06-11 02:17:15,4624,Successful Logon,temp.contractor,203.0.113.77,WIN-WKS-11,success,3,lsass.exe,Success after repeated failures
+2026-06-11 08:31:22,4624,Successful Logon,klee,192.168.1.31,WIN-WKS-05,success,2,winlogon.exe,Normal interactive login
+2026-06-11 11:05:17,4625,Failed Logon,svc_backup,203.0.113.90,SRV-BACKUP-01,failed,3,lsass.exe,Service account login from unexpected external IP
+2026-06-11 11:05:34,4625,Failed Logon,svc_backup,203.0.113.90,SRV-BACKUP-01,failed,3,lsass.exe,Service account login from unexpected external IP
+2026-06-11 11:06:02,4625,Failed Logon,svc_backup,203.0.113.90,SRV-BACKUP-01,failed,3,lsass.exe,Service account login from unexpected external IP
+2026-06-11 15:44:00,4624,Successful Logon,drodriguez,192.168.1.62,WIN-WKS-03,success,2,winlogon.exe,Normal interactive login
+2026-06-11 23:58:49,4720,User Account Created,helpdesk.temp,192.168.1.52,DC-01,success,3,net.exe,Account created outside normal hours

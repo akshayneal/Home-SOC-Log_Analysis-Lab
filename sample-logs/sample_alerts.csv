@@ -1,0 +1,6 @@
+alert_id,timestamp,source,severity,title,entity,source_ip,status
+A-001,2026-06-10 09:13:41,windows,medium,Repeated failed Windows logons,jdoe,203.0.113.55,open
+A-002,2026-06-10 10:04:15,linux,medium,Possible password spraying across multiple users,multiple,198.51.100.23,open
+A-003,2026-06-10 18:50:37,linux,high,After-hours privileged login,root,192.168.1.50,open
+A-004,2026-06-11 02:18:28,linux,high,Successful login followed by sensitive sudo command,temp.contractor,203.0.113.77,open
+A-005,2026-06-11 11:12:22,windows,medium,Service account authentication from unexpected source,svc_backup,203.0.113.90,open

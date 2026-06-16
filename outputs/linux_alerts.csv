@@ -1,0 +1,9 @@
+severity,rule,entity,source_ip,evidence,recommendation
+Medium,Repeated failed SSH logins,admin,203.0.113.55,6 failed SSH attempts for admin from 203.0.113.55.,"Review for brute-force activity, validate no successful login followed, and consider blocking the source."
+Medium,Possible SSH password spraying,"asmith, bpatel, cnguyen, drodriguez, jdoe",198.51.100.23,Failed SSH attempts from 198.51.100.23 targeted 5 accounts.,Check for successful logins from the same source and strengthen MFA/lockout protections.
+High,After-hours SSH login,root,192.168.1.50,SSH login for root at 2026-06-10 18:50:37.,Validate approved maintenance or user activity; review commands executed during the session.
+High,Sensitive sudo command,root,local,User root executed sudo command: /usr/sbin/useradd helpdesk.temp,"Confirm business justification, review prior authentication activity, and validate account privileges."
+High,Successful SSH login after repeated failures,temp.contractor,203.0.113.77,Accepted SSH login after 3 failed attempts for same user/source.,"Treat as possible compromise, review commands executed after login, and reset credentials if unauthorized."
+High,After-hours SSH login,temp.contractor,203.0.113.77,SSH login for temp.contractor at 2026-06-11 02:18:03.,Validate approved maintenance or user activity; review commands executed during the session.
+High,Sensitive sudo command,temp.contractor,local,User temp.contractor executed sudo command: /bin/cat /etc/shadow,"Confirm business justification, review prior authentication activity, and validate account privileges."
+High,Sensitive sudo command,helpdesk.temp,local,User helpdesk.temp executed sudo command: /usr/sbin/usermod -aG sudo helpdesk.temp,"Confirm business justification, review prior authentication activity, and validate account privileges."
